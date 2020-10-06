@@ -1,0 +1,1 @@
+Server caching Architecture - https://theartofmachinery.com/2016/07/30/server_caching_architectures.html
